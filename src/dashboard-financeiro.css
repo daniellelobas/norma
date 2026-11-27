@@ -1,6 +1,4 @@
 
-    
-  
 /* Estilos complementares do gráfico e dos indicadores financeiros.
    Este arquivo é importado junto com o App.css existente, sem substituí-lo. */
 
@@ -106,3 +104,220 @@
   }
 }
 
+/* CARDS DE ACESSO RÁPIDO DO DASHBOARD */
+
+.dashboard-acessos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.dashboard-acesso-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #eee7f5;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(90, 55, 120, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-acesso-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(90, 55, 120, 0.10);
+}
+
+.dashboard-acesso-icone {
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5effb;
+  border-radius: 16px;
+  font-size: 28px;
+}
+
+.dashboard-acesso-conteudo {
+  flex: 1;
+}
+
+.dashboard-acesso-conteudo h3 {
+  margin: 0 0 6px;
+  color: #49345f;
+  font-size: 18px;
+}
+
+.dashboard-acesso-conteudo p {
+  margin: 0 0 14px;
+  color: #91869e;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.dashboard-acesso-conteudo button {
+  padding: 10px 16px;
+  background: #8963b3;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dashboard-acesso-conteudo button:hover {
+  background: #704b99;
+}
+
+@media (max-width: 768px) {
+  .dashboard-acessos {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .dashboard-acesso-card {
+    padding: 18px;
+  }
+}
+
+/* =========================================
+   MELHORIA DE TIPOGRAFIA DO DASHBOARD
+   ========================================= */
+
+/* Título principal */
+.dashboard-norma h1 {
+  font-size: 28px !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.5px;
+}
+
+/* Títulos das seções e cards */
+.dashboard-norma h2 {
+  font-weight: 800 !important;
+}
+
+.dashboard-norma h3 {
+  font-size: 17px !important;
+  font-weight: 800 !important;
+}
+
+.dashboard-norma h4 {
+  font-size: 15px !important;
+  font-weight: 800 !important;
+}
+
+/* Textos e descrições */
+.dashboard-norma p {
+  font-size: 14px !important;
+  line-height: 1.5;
+}
+
+/* Textos auxiliares e informações */
+.dashboard-norma span {
+  font-size: 13px !important;
+  line-height: 1.4;
+}
+
+/* Valores financeiros e números dos indicadores */
+.dashboard-norma h2 {
+  font-weight: 800 !important;
+}
+
+/* Botões */
+.dashboard-norma button {
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+/* Tabelas dos relatórios */
+.dashboard-norma table {
+  font-size: 14px !important;
+}
+
+.dashboard-norma th,
+.dashboard-norma td {
+  padding: 11px !important;
+}
+
+/* Destaque dos valores nos cards */
+.dashboard-norma strong {
+  font-weight: 800 !important;
+}
+
+/* Melhor leitura dos cards */
+.dashboard-norma {
+  line-height: 1.5;
+}
+
+/* =========================================
+   DASHBOARD NORMA - LETRAS MAIORES
+   ========================================= */
+
+/* Título principal */
+.dashboard-norma h1 {
+  font-size: 32px !important;
+  font-weight: 800 !important;
+}
+
+/* Títulos dos cards e seções */
+.dashboard-norma h3 {
+  font-size: 19px !important;
+  font-weight: 800 !important;
+}
+
+/* Subtítulos dos cards */
+.dashboard-norma h4 {
+  font-size: 16px !important;
+  font-weight: 800 !important;
+}
+
+/* Textos e descrições */
+.dashboard-norma p {
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+}
+
+/* Textos auxiliares */
+.dashboard-norma span {
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+}
+
+/* Botões */
+.dashboard-norma button {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+
+/* Valores financeiros em destaque */
+.dashboard-norma h2 {
+  font-size: 40px !important;
+  font-weight: 800 !important;
+}
+
+/* Tabelas dos relatórios */
+.dashboard-norma table {
+  font-size: 15px !important;
+}
+
+.dashboard-norma th,
+.dashboard-norma td {
+  padding: 12px !important;
+}
+
+/* Valores importantes */
+.dashboard-norma strong {
+  font-weight: 800 !important;
+}
+
+/* Melhor espaçamento para leitura */
+.dashboard-norma {
+  line-height: 1.6;
+}
